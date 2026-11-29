@@ -114,8 +114,8 @@
                 "id": 75657790,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:30:51Z",
-                "open_issues": 461,
+                "last_commit": "2026-11-29T08:47:27Z",
+                "open_issues": 462,
                 "owner": "dotansimha",
                 "repo": "graphql-code-generator",
                 "stars": 11268,
@@ -215,7 +215,7 @@
                 "open_issues": 402,
                 "owner": "graphql",
                 "repo": "graphql-playground",
-                "stars": 8815,
+                "stars": 8813,
                 "topics": [
                   "graphiql",
                   "graphql",
@@ -279,11 +279,11 @@
                 "id": 70107786,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:27:19Z",
-                "open_issues": 4150,
+                "last_commit": "2026-11-29T11:51:14Z",
+                "open_issues": 4155,
                 "owner": "vercel",
                 "repo": "next.js",
-                "stars": 143752,
+                "stars": 143830,
                 "topics": [
                   "blog",
                   "browser",
@@ -319,7 +319,7 @@
                 "open_issues": 2354,
                 "owner": "hasura",
                 "repo": "graphql-engine",
-                "stars": 32129,
+                "stars": 32128,
                 "topics": [
                   "access-control",
                   "api",
@@ -775,7 +775,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:29:22.224Z",
+    "last_updated": "2026-11-29T12:43:36.017Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of resources, clients and tools that make working with `GraphQL and React/React Native` awesome",
