@@ -19,7 +19,7 @@
             "open_issues": 35,
             "owner": "urql-graphql",
             "repo": "urql",
-            "stars": 8988,
+            "stars": 8990,
             "topics": [
               "complex-apps",
               "exchange",
@@ -84,7 +84,7 @@
                 "open_issues": 868,
                 "owner": "meta",
                 "repo": "relay",
-                "stars": 18986,
+                "stars": 18987,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:43:41.215Z"
@@ -114,11 +114,11 @@
                 "id": 75657790,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T08:47:27Z",
-                "open_issues": 462,
+                "last_commit": "2026-11-29T21:54:12Z",
+                "open_issues": 461,
                 "owner": "dotansimha",
                 "repo": "graphql-code-generator",
-                "stars": 11268,
+                "stars": 11269,
                 "topics": [
                   "android",
                   "angular",
@@ -183,7 +183,7 @@
                 "id": 56805180,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-28T00:56:00Z",
+                "last_commit": "2026-11-30T12:52:06Z",
                 "open_issues": 101,
                 "owner": "apollographql",
                 "repo": "eslint-plugin-graphql",
@@ -279,11 +279,11 @@
                 "id": 70107786,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T11:51:14Z",
-                "open_issues": 4155,
+                "last_commit": "2026-11-30T14:25:05Z",
+                "open_issues": 4163,
                 "owner": "vercel",
                 "repo": "next.js",
-                "stars": 143830,
+                "stars": 143855,
                 "topics": [
                   "blog",
                   "browser",
@@ -319,7 +319,7 @@
                 "open_issues": 2354,
                 "owner": "hasura",
                 "repo": "graphql-engine",
-                "stars": 32128,
+                "stars": 32126,
                 "topics": [
                   "access-control",
                   "api",
@@ -662,7 +662,7 @@
                 "id": 58235421,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-28T01:48:09Z",
+                "last_commit": "2026-11-30T13:06:15Z",
                 "open_issues": 52,
                 "owner": "graphql-boilerplates",
                 "repo": "react-fullstack-graphql",
@@ -775,7 +775,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:43:36.017Z",
+    "last_updated": "2026-11-30T14:39:30.221Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of resources, clients and tools that make working with `GraphQL and React/React Native` awesome",
